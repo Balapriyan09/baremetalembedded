@@ -37,3 +37,8 @@ Understanding build procedure and linker script for bare metal embedded systems(
 | source/stm32_startup.c| Startup code for initializing the STM32 microcontroller. |
 | source/stm32_ls.ld    | Linker script defining memory layout for STM32. |
 | source/syscalls.c     | System call implementations for bare-metal environment. |
+
+
+## Additional embedded projects
+
+- [STM32 ARES Wireless RC Transmitter](projects/STM32-ARES-RC-Transmitter/README.md) — STM32F411, FreeRTOS, nRF24L01+, keypad, rotary encoder and SH1106 OLED.
