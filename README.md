@@ -39,6 +39,3 @@ Understanding build procedure and linker script for bare metal embedded systems(
 | source/syscalls.c     | System call implementations for bare-metal environment. |
 
 
-## Additional embedded projects
-
-- [STM32 ARES Wireless RC Transmitter](projects/STM32-ARES-RC-Transmitter/README.md) — STM32F411, FreeRTOS, nRF24L01+, keypad, rotary encoder and SH1106 OLED.
