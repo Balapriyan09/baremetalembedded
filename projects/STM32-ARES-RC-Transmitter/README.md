@@ -2,6 +2,8 @@
 
 An STM32F411-based programmable RC transmitter using an nRF24L01+ radio link, FreeRTOS, analog control inputs, a keypad, rotary encoder, SH1106 OLED interface, persistent settings, and receiver-side link-loss handling.
 
+> **Repository status:** This commit adds the project landing page and portfolio index. The firmware source tree, detailed docs, test files, and hardware images from the source archive have not yet been uploaded to GitHub.
+>
 > **Validation status:** The supplied release includes extensive host-side tests and documentation, but it is not a verified target release. The validation report states that an ARM target build and final hardware run were not completed for this archive. Review docs/VALIDATION_REPORT.md before using or modifying the firmware.
 
 ## Hardware and firmware
@@ -53,7 +55,7 @@ docs/            Setup, pin mapping, RTOS, UI and validation notes
 - The receiver must use the matching Protocol V2 frame format for AUX2 and the additional switch bits.
 - The receiver's arming interlock is optional and disabled by default.
 
-See docs/VALIDATION_REPORT.md, docs/RTOS_ARCHITECTURE.md, docs/PIN_MAPPING_GUIDE.md, and docs/USER_GUIDE.md for the detailed engineering record.
+The source archive contains the detailed validation report, RTOS architecture notes, pin mapping guide, and user guide; these files still need to be committed alongside the firmware source.
 
 ## Scope
 
